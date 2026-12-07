@@ -1,7 +1,8 @@
 {
   "name": "delete_calendar",
-  "description": "Delete a calendar from the CalDAV server by name.",
+  "description": "Delete a calendar from the CalDAV server by name. Every call needs the owner's approval before it runs: a call that is waiting does not run and returns a message that tells you to wait for the approval.",
   "entrypoint": "run.py",
+  "approval": {},
   "parameters": {
     "name": {
       "type": "string",

@@ -73,6 +73,14 @@ uv run --with pytest --with caldav --with icalendar --with tzdata --with recurri
 | `complete_todo` | Mark a todo as completed |
 | `delete_todo` | Delete a todo by UID |
 
+## Approvals
+
+On a Stavrobot version that supports tool approvals, `delete_calendar`, `delete_event` and `delete_todo` need your approval for every call. Deleting a calendar also deletes the events and todos in it. When the agent makes a call, nothing is deleted until you approve, and Stavrobot sends you an approval request. You can approve that one call, or allow the tool as a whole for 1 hour, for 1 day, or always. You can see and revoke approvals on the `/approvals` page of the web interface.
+
+Each of the three tools has its own approvals: allowing one does not allow the other two. The other tools need no approval.
+
+Older Stavrobot versions ignore this setting and delete calendars, events and todos without asking.
+
 ## License
 
 AGPL-3.0. See [LICENSE](LICENSE).
